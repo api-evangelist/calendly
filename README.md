@@ -72,32 +72,37 @@ Calendly is a scheduling automation platform that helps individuals, teams, and 
 
 Everything profiled for Calendly is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/calendly/](https://apis.io/providers/calendly/)** — or go straight to one of the APIs or properties below.
 
-### APIs (14)
+### APIs (18)
 
 - [Calendly Webhook API](https://apis.io/apis/calendly/webhook-api/) — The Calendly Webhook API enables developers to receive real-time notifications when scheduling events occur in Calendly. By creating webhook subscriptions,…
 - [Calendly Embed API](https://apis.io/apis/calendly/embed-api/) — The Calendly Embed API allows developers to integrate Calendly scheduling pages directly into their websites and applications. It supports inline embeds,…
-- [Calendly Activity Log API](https://apis.io/apis/calendly/calendly-activity-log-api/) — Endpoints for retrieving activity log entries for an organization.
 - [Calendly Availability API](https://apis.io/apis/calendly/calendly-availability-api/) — Endpoints for viewing available times for event types and managing user availability schedules.
-- [Calendly Data Compliance API](https://apis.io/apis/calendly/calendly-data-compliance-api/) — Endpoints for handling data compliance requests such as deletion and retrieval of invitee data.
-- [Calendly Event Types API](https://apis.io/apis/calendly/calendly-event-types-api/) — Endpoints for listing, retrieving, and managing event types that define the kinds of meetings users can schedule.
 - [Calendly Groups API](https://apis.io/apis/calendly/calendly-groups-api/) — Endpoints for listing and retrieving organization groups.
-- [Calendly Invitees API](https://apis.io/apis/calendly/calendly-invitees-api/) — Endpoints for listing, retrieving, and creating invitees on scheduled events.
 - [Calendly Organizations API](https://apis.io/apis/calendly/calendly-organizations-api/) — Endpoints for managing organization memberships, invitations, and organization-level settings.
-- [Calendly Routing Forms API](https://apis.io/apis/calendly/calendly-routing-forms-api/) — Endpoints for listing and retrieving routing forms and their submissions.
-- [Calendly Scheduled Events API](https://apis.io/apis/calendly/calendly-scheduled-events-api/) — Endpoints for listing, retrieving, and canceling scheduled events (booked meetings).
 - [Calendly Shares API](https://apis.io/apis/calendly/calendly-shares-api/) — Endpoints for creating and managing shareable scheduling links.
 - [Calendly Users API](https://apis.io/apis/calendly/calendly-users-api/) — Endpoints for retrieving user information and managing user accounts within Calendly.
-- [Calendly Webhook Subscriptions API](https://apis.io/apis/calendly/calendly-webhook-subscriptions-api/) — Endpoints for creating, listing, retrieving, and deleting webhook subscriptions that receive real-time event notifications.
+- [Calendly Activity Log API](https://apis.io/apis/calendly/calendly-activitylog-api/) — The activityLog API from Calendly — 1 operation(s) for activitylog.
+- [Calendly Contacts API](https://apis.io/apis/calendly/calendly-contacts-api/) — The contacts API from Calendly — 4 operation(s) for contacts.
+- [Calendly Data Compliance API](https://apis.io/apis/calendly/calendly-datacompliance-api/) — The dataCompliance API from Calendly — 2 operation(s) for datacompliance.
+- [Calendly Event Types API](https://apis.io/apis/calendly/calendly-eventtypes-api/) — The eventTypes API from Calendly — 5 operation(s) for eventtypes.
+- [Calendly Locations API](https://apis.io/apis/calendly/calendly-locations-api/) — The Locations API from Calendly — 1 operation(s) for locations.
+- [Calendly Notetaker API](https://apis.io/apis/calendly/calendly-notetaker-api/) — The notetaker API from Calendly — 3 operation(s) for notetaker.
+- [Calendly Outgoing Communications API](https://apis.io/apis/calendly/calendly-outgoingcommunications-api/) — The outgoingCommunications API from Calendly — 1 operation(s) for outgoingcommunications.
+- [Calendly Routing Forms API](https://apis.io/apis/calendly/calendly-routingforms-api/) — The routingForms API from Calendly — 4 operation(s) for routingforms.
+- [Calendly Scheduled Events API](https://apis.io/apis/calendly/calendly-scheduledevents-api/) — The scheduledEvents API from Calendly — 8 operation(s) for scheduledevents.
+- [Calendly Webhooks API](https://apis.io/apis/calendly/calendly-webhooks-api/) — The Webhooks API from Calendly — 3 operation(s) for webhooks.
+- [Calendly Scheduling Links API](https://apis.io/apis/calendly/calendly-scheduling-links-api/) — The Scheduling Links API from Calendly, for scheduling links.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Calendly Webhook Events](https://apis.io/asyncapis/calendly/calendly-webhook-api-asyncapi/)
+- [Calendly Webhooks](https://apis.io/asyncapis/calendly/calendly-webhooks/)
 
 #### Event channels (3)
 
@@ -119,13 +124,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Calendly Agentic Access](https://apis.io/agentic-access/calendly/calendly-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (63)
 
 The data models the API reads and writes.
 
+- [activityLog_list-activity-log-entries_Response_200](https://apis.io/schemas/calendly/calendly-activity-log-list-activity-log-entries-response-200/)
+- [availability_get-event-type-availability_Response_200](https://apis.io/schemas/calendly/calendly-availability-get-event-type-availability-response-200/)
+- [availability_list-user-availability-schedules_Response_200](https://apis.io/schemas/calendly/calendly-availability-list-user-availability-schedules-response-200/)
+- [availability_list-user-busy-times_Response_200](https://apis.io/schemas/calendly/calendly-availability-list-user-busy-times-response-200/)
+- [availability_update-event-type-availability_Response_200](https://apis.io/schemas/calendly/calendly-availability-update-event-type-availability-response-200/)
+- [Contacts_list-contact-custom-field-definitions_Response_200](https://apis.io/schemas/calendly/calendly-contacts-list-contact-custom-field-definitions-response-200/)
+- [Contacts_list-contacts_Response_200](https://apis.io/schemas/calendly/calendly-contacts-list-contacts-response-200/)
+- [ContactsPostRequestBodyContentApplicationJsonSchemaCustomFieldsItems](https://apis.io/schemas/calendly/calendly-contacts-post-request-body-content-application-json-schema-custom-fields-items/)
+- [ContactsUuidPatchRequestBodyContentApplicationJsonSchemaCustomFieldsItems](https://apis.io/schemas/calendly/calendly-contacts-uuid-patch-request-body-content-application-json-schema-custom-fields-items/)
+- [dataCompliance_delete-invitee-data_Response_202](https://apis.io/schemas/calendly/calendly-data-compliance-delete-invitee-data-response-202/)
+- [dataCompliance_delete-scheduled-event-data_Response_202](https://apis.io/schemas/calendly/calendly-data-compliance-delete-scheduled-event-data-response-202/)
+- [Email](https://apis.io/schemas/calendly/calendly-email/)
 - [Calendly Event Type](https://apis.io/schemas/calendly/calendly-event-type/)
+- [EventTypeAvailabilitySchedulesPatchRequestBodyContentApplicationJsonSchemaAvailabilityRule](https://apis.io/schemas/calendly/calendly-event-type-availability-schedules-patch-request-body-content-application-json-schema-availability-rule/)
+- [EventTypeAvailabilitySchedulesPatchRequestBodyContentApplicationJsonSchemaAvailabilitySetting](https://apis.io/schemas/calendly/calendly-event-type-availability-schedules-patch-request-body-content-application-json-schema-availability-setting/)
+- [eventTypes_list-event-type-available-times_Response_200](https://apis.io/schemas/calendly/calendly-event-types-list-event-type-available-times-response-200/)
+- [eventTypes_list-event-type-memberships_Response_200](https://apis.io/schemas/calendly/calendly-event-types-list-event-type-memberships-response-200/)
+- [eventTypes_list-event-types_Response_200](https://apis.io/schemas/calendly/calendly-event-types-list-event-types-response-200/)
+- [EventTypesUuidPatchRequestBodyContentApplicationJsonSchemaLocale](https://apis.io/schemas/calendly/calendly-event-types-uuid-patch-request-body-content-application-json-schema-locale/)
+- [groups_get-group-relationship_Response_200](https://apis.io/schemas/calendly/calendly-groups-get-group-relationship-response-200/)
+- [groups_get-group_Response_200](https://apis.io/schemas/calendly/calendly-groups-get-group-response-200/)
+- [groups_list-group-relationships_Response_200](https://apis.io/schemas/calendly/calendly-groups-list-group-relationships-response-200/)
+- [groups_list-groups_Response_200](https://apis.io/schemas/calendly/calendly-groups-list-groups-response-200/)
 - [Calendly Invitee](https://apis.io/schemas/calendly/calendly-invitee/)
-- [Calendly Scheduled Event](https://apis.io/schemas/calendly/calendly-scheduled-event/)
+- [InviteeLocation](https://apis.io/schemas/calendly/calendly-invitee-location/)
+- …and 38 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -151,12 +179,34 @@ Postman and Open Collection request collections.
 - [Calendly Scheduling Activity Log Users API](https://apis.io/collections/calendly/open-calendly-users-api/)
 - [Calendly Scheduling Activity Log Webhook Subscriptions API](https://apis.io/collections/calendly/open-calendly-webhook-subscriptions-api/)
 
-#### Governance rules (2)
+#### Overlays (16)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Calendly Activitylog Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-activitylog-api-phrasing-overlay/)
+- [Calendly Availability Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-availability-api-phrasing-overlay/)
+- [Calendly Contacts Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-contacts-api-phrasing-overlay/)
+- [Calendly Datacompliance Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-datacompliance-api-phrasing-overlay/)
+- [Calendly Eventtypes Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-eventtypes-api-phrasing-overlay/)
+- [Calendly Groups Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-groups-api-phrasing-overlay/)
+- [Calendly Locations Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-locations-api-phrasing-overlay/)
+- [Calendly Notetaker Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-notetaker-api-phrasing-overlay/)
+- [Calendly Organizations Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-organizations-api-phrasing-overlay/)
+- [Calendly Outgoingcommunications Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-outgoingcommunications-api-phrasing-overlay/)
+- [Calendly Routingforms Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-routingforms-api-phrasing-overlay/)
+- [Calendly Scheduledevents Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-scheduledevents-api-phrasing-overlay/)
+- [Calendly Scheduling Links Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-scheduling-links-api-phrasing-overlay/)
+- [Calendly Shares Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-shares-api-phrasing-overlay/)
+- [Calendly Users Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-users-api-phrasing-overlay/)
+- [Calendly Webhooks Api Phrasing Overlay](https://apis.io/overlays/calendly/calendly-webhooks-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Calendly — asyncapi rules](https://apis.io/rules/calendly/calendly-asyncapi-spectral-rules/)
 - [Calendly — jsonschema rules](https://apis.io/rules/calendly/calendly-jsonschema-spectral-rules/)
+- [Calendly API Rules](https://apis.io/rules/calendly/calendly-rules/)
 
 #### Security (3)
 
@@ -190,25 +240,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://calendly.com/)
 - [Documentation](https://developer.calendly.com/api-docs)
+- [Getting started](https://developer.calendly.com/docs/getting-started/overview)
+- [API reference](https://developer.calendly.com/docs/getting-started/introduction.md)
+- [Pricing](https://calendly.com/pricing)
+- [Support](https://calendly.com/help)
+- [Changelog](https://calendly.com/release-notes)
 - [Blog](https://calendly.com/blog)
+- [Security](https://calendly.com/security)
 - [Terms of service](https://calendly.com/terms)
 - [Privacy policy](https://calendly.com/privacy)
 - [GitHub](https://github.com/calendly)
 
 ## API Evangelist rating
 
-**Kin Score 40.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 61.7 |
+| Contract quality | 67.1 |
 | Contract governance | 13.6 |
-| Operational transparency | 18.4 |
-| Developer ergonomics | 25.0 |
-| Access clarity | 35.5 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 34.5 |
+| Access clarity | 55.3 |
 
-**Agent readiness 48.1** — agent-ready (gated down from agent-native)
+**Agent readiness 47.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -221,7 +277,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -233,6 +289,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
