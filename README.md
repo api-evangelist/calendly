@@ -91,7 +91,7 @@ Everything profiled for Calendly is published on APIs.io rather than in this rep
 - [Calendly Routing Forms API](https://apis.io/apis/calendly/calendly-routingforms-api/) — The routingForms API from Calendly — 4 operation(s) for routingforms.
 - [Calendly Scheduled Events API](https://apis.io/apis/calendly/calendly-scheduledevents-api/) — The scheduledEvents API from Calendly — 8 operation(s) for scheduledevents.
 - [Calendly Webhooks API](https://apis.io/apis/calendly/calendly-webhooks-api/) — The Webhooks API from Calendly — 3 operation(s) for webhooks.
-- [Calendly Scheduling Links API](https://apis.io/apis/calendly/calendly-scheduling-links-api/) — The Scheduling Links API from Calendly, for scheduling links.
+- [Calendly Scheduling Links API](https://apis.io/apis/calendly/calendly-scheduling-links-api/) — The Scheduling Links API from Calendly — 1 operation(s) for scheduling links.
 
 ### Published properties
 
@@ -215,6 +215,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Calendly Authentication](https://apis.io/security/calendly/calendly-authentication/)
 - [Calendly Domain Security](https://apis.io/security/calendly/calendly-domain-security/)
 - [Calendly Vulnerability Disclosure](https://apis.io/security/calendly/calendly-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Calendly Scopes](https://apis.io/scopes/calendly/calendly-scopes/)
 
 #### Plans and pricing (1)
 
